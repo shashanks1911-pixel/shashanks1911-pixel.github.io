@@ -1,4 +1,4 @@
-:HL["/_next/static/css/14644d765ba1dc7a.css","style"]
+:HL["/_next/static/css/f6ca73518e219372.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"route","t":"oc","k":"recruiter/business-strategy","s":["_not-found","_global-error","og.png"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"tpwYbL979jXlf_dTHtXEO","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Frz29fq5OS3kDsbZu6xrX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
