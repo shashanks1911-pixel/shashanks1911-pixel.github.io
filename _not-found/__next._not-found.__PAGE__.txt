@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"static/chunks/app/layout.static-d839f5bc7048a09b.js"
+3:I[2593,["71","$2"],""]
+4:I[7121,[],""]
+5:I[4581,[],""]
+c:I[484,[],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[484,[],"$10"]
+12:"MetadataBoundary"
+13:I[484,[],"$12"]
+:HL["/_next/static/css/3daf4888c1da62ba.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"site not-found","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":"This page took an intermission."}],["$","p",null,{"className":"lead","children":"The link may be old, or the page was renamed."}],["$","p",null,{"children":["$","a",null,{"className":"btn btn-primary","href":"/","children":"Back to the portfolio"}]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/3daf4888c1da62ba.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"data-scroll-behavior":"smooth","children":[["$","head",null,{"children":[["$","$L3",null,{"id":"boot","strategy":"beforeInteractive","children":"(function(d){d.documentElement.classList.add('js');setTimeout(function(){if(!window.__ssHydrated)d.documentElement.classList.remove('js')},4000)})(document);(function(d){var t=\"light\";try{if(location.pathname.indexOf('/preview')!==0){var s=localStorage.getItem('theme');if(s==='dark'||s==='light')t=s}}catch(e){}d.documentElement.dataset.theme=t})(document)"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Shashank Shekhar\",\"description\":\"In four years at Headout, I went from operations intern to managing pricing and supply for an $18.25M live entertainment portfolio. I mapped seats for View-from-Seat previews across 21 West End productions and automated listings so shows could go on sale in hours.\",\"jobTitle\":\"MBA Candidate, SBM–NMIMS Mumbai\",\"alumniOf\":[\"SBM–NMIMS Mumbai\",\"MIT-WPU Pune\"],\"sameAs\":[\"https://www.linkedin.com/in/shashank-shekhar-718215180/\",\"https://github.com/shashanks1911-pixel\"]}"}}]]}],["$","body",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"site not-found","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":"This page took an intermission."}],["$","p",null,{"className":"lead","children":"The link may be old, or the page was renamed."}],["$","p",null,{"children":["$","a",null,{"className":"btn btn-primary","href":"/","children":"Back to the portfolio"}]}]]}],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#000000","media":"(prefers-color-scheme: dark)"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$7"}},"u":"$@15","b":"qlO8Kf07ZPPMYJuVFeDHh"}
+e:null
+7:300
+15:true
+7:C
+9:"$undefined"
+6:"$undefined"
+14:"$undefined"
+f:"$undefined"
