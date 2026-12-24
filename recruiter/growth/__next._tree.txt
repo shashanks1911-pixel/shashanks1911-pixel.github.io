@@ -1,4 +1,4 @@
 :HL["/_next/static/css/f6ca73518e219372.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"route","t":"oc","k":"recruiter/growth","s":["_not-found","_global-error","og.png"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"Frz29fq5OS3kDsbZu6xrX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"HzJ5S3k4_AS6FwQvVExAz","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
